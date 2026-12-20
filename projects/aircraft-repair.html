@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Aircraft Repair Patch: FEA-driven design, machine shop fabrication, and experimental strain-gauge validation of a riveted Al 6061 repair patch for ENGR 30861."
+    >
+    <title>Aircraft Repair Patch | Allison Casey</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../styles.css?v=6">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html#projects" aria-label="Back to Allison Casey Projects">
+        <span>&larr; Allison Casey</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Top Hero -->
+      <section class="section detail-hero" aria-labelledby="project-title">
+        <div class="detail-intro">
+          <p class="eyebrow">Spring 2026 &middot; ENGR 30861 Mechanical Systems Lab I &middot; TCU</p>
+          <h1 id="project-title">Aircraft Repair Patch</h1>
+          <p class="lead">
+            End-to-end structural repair of a cracked aluminum aircraft skin panel—combining Inventor Nastran FEA, rivet-pattern optimization, shop-drawing revisions, and experimental strain-gauge validation to cut crack-tip stress by 92.9%.
+          </p>
+          <div class="hero-btn-group">
+            <a class="button primary" href="../assets/aircraft-repair/lab-report.pdf" target="_blank" rel="noopener noreferrer">Read Lab Report (PDF)</a>
+            <a class="button secondary" href="../assets/aircraft-repair/final-presentation.pdf" target="_blank" rel="noopener noreferrer">View Presentation (PDF)</a>
+          </div>
+        </div>
+
+        <aside class="detail-card" aria-label="Project summary">
+          <div>
+            <span class="detail-label">Team &amp; Timeline</span>
+            <p>4-student team (Lance Boneau, Allison Casey, Hudson Hooper, Jack Libby) &middot; Mar 24 &ndash; Apr 25, 2026</p>
+          </div>
+          <div>
+            <span class="detail-label">Role</span>
+            <p>Documentation &amp; Presentation Lead &mdash; assembled CDR &amp; Final Presentation, authored the Final Lab Report, and coordinated deliverables</p>
+          </div>
+          <div>
+            <span class="detail-label">Tools &amp; Equipment</span>
+            <p>Autodesk Inventor Professional Nastran, CAD shop drawings, Al 6061-T6/riveting tools, Model P-3500 strain indicator, flexure frame</p>
+          </div>
+          <div>
+            <span class="detail-label">Category</span>
+            <p>Mechanical</p>
+          </div>
+          <div>
+            <span class="detail-label">Headline Result</span>
+            <p>92.92% crack-tip stress reduction (FEA) &middot; 60.7&ndash;62.7% measured strain reduction along crack &middot; &le;7.7% FEA-to-test difference</p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Overview & Problem Section -->
+      <section class="section story-section">
+        <h2>Overview</h2>
+        <div>
+          <p>
+            Simulated cracks in aluminum aircraft skins create sharp stress concentrations that accelerate fatigue failure under repeated loading. In ENGR 30861, our team was tasked with designing, fabricating, and validating a riveted repair patch for a 1/8" &times; 4" &times; 16" Al 6061 cantilever panel containing a 3/16" hole (missing rivet) and two 1/2" transverse slots simulating crack propagation.
+          </p>
+          <p>
+            Constraints required a lightweight, manufacturable repair using at most <strong>12 aluminum-only rivets</strong> (to prevent galvanic corrosion), backed by FEA justification and fatigue rationale, and load-tested under a 10 lbf tip load. I served as <strong>Documentation &amp; Presentation Lead</strong>, authoring our 22-page final lab report, assembling both the Critical Design Review and Final Presentation decks, and keeping our modeling, test, and machine-shop deliverables aligned.
+          </p>
+          <div class="callout-box">
+            <strong>Final Selected Design:</strong> An octagonal Al 6061 single-doubler patch with filleted edges and <strong>11 optimized aluminum rivets</strong> arranged symmetrically around the defect and weighted toward the slot tips.
+          </div>
+
+          <div class="media-grid cols-2" style="margin-top: 20px;">
+            <figure class="media-card">
+              <div class="media-frame is-contain has-image">
+                <img
+                  src="../assets/aircraft-repair/cracked-panel.jpg"
+                  alt="Close-up of the aluminum test panel showing the simulated missing rivet hole and transverse crack slots"
+                >
+              </div>
+              <figcaption>Unpatched Al 6061 test panel featuring the simulated rivet hole and transverse crack slots.</figcaption>
+            </figure>
+
+            <figure class="media-card">
+              <div class="media-frame is-contain has-image">
+                <img
+                  src="../assets/aircraft-repair/fbd-diagram.jpg"
+                  alt="Simplified free-body diagram of the cantilevered panel with patch and 10 lbf tip load"
+                >
+              </div>
+              <figcaption>Free-body diagram showing the 2" clamped end, patch region, gravity, and 10 lbf load at 12.5" from fixity.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Modeling, Optimization & Fabrication Section -->
+      <section class="section story-section">
+        <h2>Modeling &amp; Fabrication</h2>
+        <div>
+          <ul class="impact-list">
+            <li>
+              <strong>Hand-Calc Calibration &amp; Mesh Convergence:</strong> Validated the cantilever beam deflection formula (<em>&delta;</em> = <em>Pa</em><sup>2</sup>(3<em>L</em> &minus; <em>a</em>) / 6<em>EI</em> = 1.256 in). Calibrating panel thickness in Inventor (0.122" &rarr; 0.1168") aligned FEA within 0.07% of beam theory. Run 4 meshing (0.010" avg element size, 88,523 nodes, 43,786 elements) converged to 0.09% deflection change vs. Run 5 with 6&times; fewer elements.
+            </li>
+            <li>
+              <strong>Rivet-Pattern Optimization:</strong> Starting from the full rivet layout, rivets were systematically removed one by one and re-simulated; eliminating Rivet 12 changed crack-tip stress by only +0.02 ksi, yielding an 11-rivet pattern that preserved full load redistribution within the 12-rivet limit.
+            </li>
+            <li>
+              <strong>Machine Shop Drawing Iterations:</strong> After three drawing revisions with Jason Matthews in the TCU Machine Shop—correcting X/Y view alignment and adding missing machining dimensions/notes—the octagonal patch was fabricated on a 3&ndash;4 day turnaround and riveted after practice runs on scrap aluminum.
+            </li>
+          </ul>
+
+          <div class="media-grid cols-2" style="margin-top: 20px;">
+            <figure class="media-card">
+              <div class="media-frame is-contain has-image">
+                <img
+                  src="../assets/aircraft-repair/fea-mesh.png"
+                  alt="Inventor Nastran FEA mesh of the patched aluminum panel with refined elements around rivet holes and crack tips"
+                >
+              </div>
+              <figcaption>Patched assembly mesh in Inventor Nastran with refinement around the slot tips and 11 rivet holes.</figcaption>
+            </figure>
+
+            <figure class="media-card">
+              <div class="media-frame is-contain has-image">
+                <img
+                  src="../assets/aircraft-repair/shop-drawing-final.jpg"
+                  alt="Approved final CAD shop drawing of the octagonal Al 6061 repair patch with dimensions and notes"
+                >
+              </div>
+              <figcaption>Revision 3 (approved) TCU Machine Shop drawing detailing symmetry, R0.5 fillets, and 11 &Oslash;0.188" holes.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experimental Validation & Results Section -->
+      <section class="section story-section">
+        <h2>Results &amp; Validation</h2>
+        <div>
+          <p>
+            Both the unpatched baseline and repaired panels were tested in a flexure frame across three loading runs using a Model P-3500 portable strain indicator. FEA stress and deflection predictions matched experimental strain gauges along the crack line closely—within <strong>5.88%</strong> on the baseline panel (G1&ndash;G3) and within <strong>7.69%</strong> on the patched panel (G1&ndash;G2).
+          </p>
+
+          <figure class="media-card" style="margin-top: 16px;">
+            <div class="media-frame is-contain has-image" style="aspect-ratio: 16 / 6.2; background: #ffffff;">
+              <img
+                src="../assets/aircraft-repair/fea-comparison-chart.png"
+                alt="Comparison bar charts showing FEA stress, tip deflection, and factor of safety before and after repair"
+              >
+            </div>
+            <figcaption>FEA before-vs.-after comparison: crack-tip stress dropped 92.9% (16.38 &rarr; 1.16 ksi), max von Mises dropped 53.9% (31.76 &rarr; 14.63 ksi), tip deflection dropped 67.1% (1.256 &rarr; 0.413 in), and minimum FOS rose from 2.31 to 2.73 (crack-tip FOS reached 15).</figcaption>
+          </figure>
+
+          <div class="media-grid cols-2" style="margin-top: 20px;">
+            <figure class="media-card">
+              <div class="media-frame is-contain has-image">
+                <img
+                  src="../assets/aircraft-repair/strain-reduction-chart.png"
+                  alt="Measured average strain comparison before and after installing the repair patch"
+                >
+              </div>
+              <figcaption>Measured strain along the crack dropped 62.7% at G1 (697 &rarr; 260 &mu;&epsilon;) and 60.7% at G2 (565 &rarr; 222 &mu;&epsilon;).</figcaption>
+            </figure>
+
+            <figure class="media-card">
+              <div class="media-frame has-image">
+                <img
+                  src="../assets/aircraft-repair/test-rig-deflected.jpg"
+                  alt="Patched aluminum panel mounted and loaded inside the flexure frame test rig"
+                >
+              </div>
+              <figcaption>Patched panel undergoing cantilever load testing in the flexure frame.</figcaption>
+            </figure>
+          </div>
+
+          <div class="media-grid cols-2" style="margin-top: 20px;">
+            <figure class="media-card">
+              <div class="media-frame is-contain has-image" style="background: #2f5b8a;">
+                <img
+                  src="../assets/aircraft-repair/fea-stress-unpatched.jpg"
+                  alt="Unpatched beam von Mises stress contour peaking at 31.76 ksi"
+                >
+              </div>
+              <figcaption>Baseline von Mises contour: 31.76 ksi peak, 16.38 ksi at the crack tip.</figcaption>
+            </figure>
+
+            <figure class="media-card">
+              <div class="media-frame is-contain has-image" style="background: #2f5b8a;">
+                <img
+                  src="../assets/aircraft-repair/fea-stress-patched.jpg"
+                  alt="Patched beam von Mises stress contour peaking at 14.63 ksi away from crack tip"
+                >
+              </div>
+              <figcaption>Patched von Mises contour: peak drops to 14.63 ksi and shifts away from the crack to the rivets.</figcaption>
+            </figure>
+          </div>
+
+          <div class="media-grid cols-2" style="margin-top: 20px;">
+            <figure class="media-card">
+              <div class="media-frame is-portrait has-image">
+                <img
+                  src="../assets/aircraft-repair/patched-panel.jpg"
+                  alt="Close-up of the machined octagonal repair patch fastened with 11 aluminum rivets"
+                >
+              </div>
+              <figcaption>Installed octagonal Al 6061 patch fastened with 11 aluminum rivets.</figcaption>
+            </figure>
+
+            <figure class="media-card">
+              <div class="media-frame is-portrait is-contain has-image">
+                <img
+                  src="../assets/aircraft-repair/gauges-installed.jpg"
+                  alt="Reverse side of the patched panel showing re-mounted strain gauges G1, G2, and G4"
+                >
+              </div>
+              <figcaption>Re-mounted gauges on the back face: G1 and G2 along the crack line, plus far-field control G4.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lessons Learned Section -->
+      <section class="section story-section">
+        <h2>Lessons Learned</h2>
+        <div>
+          <p>
+            Documenting honest engineering trade-offs was just as valuable as the headline stress reduction. Two discrepancies shaped our post-project takeaways:
+          </p>
+          <ul class="impact-list">
+            <li>
+              <strong>90&deg; Patch Rotation &amp; Lost G3 Gauge:</strong> A drawing-to-shop orientation miscommunication led to the patch being installed rotated 90&deg; from the intended FEA axis. That left insufficient clearance to re-mount Gauge 3 and slightly shifted G1 and G2—reinforcing the need to lock a shared +X/+Y coordinate convention across CAD, FEA, and shop drawings before machining.
+            </li>
+            <li>
+              <strong>G4 Control Gauge Anomaly:</strong> Far-field control gauge G4 read 832 &mu;&epsilon; baseline vs. 452 &mu;&epsilon; FEA (45.7% diff) and 881 &mu;&epsilon; post-repair vs. 192 &mu;&epsilon; FEA. Root causes likely include simplified fixed-end boundary modeling (omitting compliance in the 2" clamped region) and minor gauge alignment drift.
+            </li>
+            <li>
+              <strong>Future Process Improvements:</strong> Center-punch original gauge locations before riveting for exact 1-to-1 comparisons, model the physical clamp fixture directly in FEA, and use a one-page drawing checklist before shop submissions.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="section" style="padding-top: 0;">
+        <div class="project-story-footer">
+          <a class="button secondary" href="goldman-calculator.html">&larr; Previous Project: Goldman Sachs Calculator</a>
+          <a class="button primary" href="illuminart.html">Next Project: Illuminart &rarr;</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Allison Casey. Built to grow with the work.</p>
+    </footer>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

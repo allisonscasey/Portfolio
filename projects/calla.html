@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Calla: a women-first health-tracking wearable combining a discreet biometric inner band with interchangeable snap-on jewelry bracelets."
+    >
+    <title>Calla | Allison Casey</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="../styles.css?v=8">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html#projects" aria-label="Back to Allison Casey Projects">
+        <span>&larr; Allison Casey</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Top Hero -->
+      <section class="section detail-hero" aria-labelledby="project-title">
+        <div class="detail-intro">
+          <p class="eyebrow">Fall 2026 &middot; Tech Entrepreneurship &middot; Solo Venture Concept</p>
+          <h1 id="project-title">Calla</h1>
+          <p class="lead">
+            &ldquo;Discreet by design.&rdquo; A women-first wearable health tracker built around a low-power inner biometric data band concealed inside interchangeable snap-on jewelry bracelets.
+          </p>
+          <div class="hero-btn-group">
+            <a class="button primary" href="../assets/calla/investor-deck.pdf" target="_blank" rel="noopener noreferrer">View Investor Deck (PDF)</a>
+            <a class="button secondary" href="#architecture">Technical Architecture</a>
+            <a class="button secondary" href="#validation">Customer Validation</a>
+          </div>
+        </div>
+
+        <aside class="detail-card" aria-label="Project summary">
+          <div>
+            <span class="detail-label">Founder &amp; Stage</span>
+            <p>Allison Casey (Solo Founder) &middot; Concept, technical architecture, customer discovery &amp; investor pitch deck</p>
+          </div>
+          <div>
+            <span class="detail-label">Hardware Focus</span>
+            <p>Multi-wavelength PPG, accelerometer/gyro, NTC thermistor, EDA, ambient light, BLE, interchangeable snap-on shell IP</p>
+          </div>
+          <div>
+            <span class="detail-label">Categories</span>
+            <p>Mechanical &middot; Electrical &middot; Design &amp; Innovation</p>
+          </div>
+          <div>
+            <span class="detail-label">Validation &amp; Market</span>
+            <p>8 interviews (100% interest; 88% yes/conditional at $300) &middot; $2.5B US wearables TAM &middot; $700M SAM &middot; $15M Yr 5 SOM</p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Overview Section -->
+      <section class="section story-section">
+        <h2>Overview</h2>
+        <div>
+          <p>
+            Mainstream wearables largely force a trade-off between continuous biometric insight and everyday style, and many commercial algorithms still rely heavily on male-default research datasets, adjusting for female bodies only by height and weight. As a result, women often take trackers off for professional environments, formal events, or sleep.
+          </p>
+          <p>
+            Calla solves both gaps with a modular two-part system: a slim silicone data band worn solo for workouts and sleep, paired with interchangeable snap-on jewelry bracelets that conceal the hardware for office wear or formal occasions. Classified as a wellness device with a privacy-by-default pledge (no selling or sharing of user data), Calla aims to deliver continuous, female-centered insights without looking like a gadget.
+          </p>
+          <div class="callout-box">
+            <strong>Three Core Problems Addressed:</strong> Male-default wearable algorithms, digital intrusion from over-featured screens, and aesthetic compromise across work, athletic, and formal settings.
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Architecture Section -->
+      <section class="section story-section" id="architecture">
+        <h2>Technical Architecture</h2>
+        <div>
+          <p>
+            Across a semester of sensor, battery, and wearable-design research (including literature review on PPG motion artifacts and wrist-based sensing), I defined a modular hardware and data architecture prioritizing comfort, durability, and long battery life:
+          </p>
+          <ul class="impact-list">
+            <li>
+              <strong>Biometric Sensor Stack:</strong> Multi-wavelength PPG (heart rate, HRV, SpO<sub>2</sub> principles), accelerometer + gyroscope (motion tracking and artifact mitigation), NTC thermistor (skin temperature), electrodermal activity (EDA), and ambient light sensing.
+            </li>
+            <li>
+              <strong>Interchangeable Mechanical IP:</strong> Proprietary snap-on outer bracelet designed to conceal the core band while resisting tarnishing, scratching, sweat, and water. This mechanical design serves as Calla's primary patentable defensibility.
+            </li>
+            <li>
+              <strong>Power &amp; Connectivity:</strong> Long battery life prioritized directly from interview feedback, paired with low-duty-cycle Bluetooth Low Energy (BLE) syncing and extended offline onboard storage.
+            </li>
+            <li>
+              <strong>Women-First Algorithm Plan:</strong> Long-term roadmap centered on in-house studies collecting continuous data from women across life stages and menstrual-cycle phases rather than scaling male-trained baselines.
+            </li>
+          </ul>
+
+          <figure class="media-card" style="margin-top: 22px;">
+            <div class="media-frame is-contain has-image" style="aspect-ratio: 2 / 1; background: #ffffff;">
+              <img
+                src="../assets/calla/calla-architecture.png"
+                alt="Calla modular system architecture diagram showing active, everyday, and formal wear modes above the inner biometric data band subsystems"
+              >
+            </div>
+            <figcaption>Modular concept architecture linking three wear modes to one core sensor band, women-first algorithms, and privacy-by-default data handling.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Research & Customer Validation Section -->
+      <section class="section story-section" id="validation">
+        <h2>Research &amp; Validation</h2>
+        <div>
+          <p>
+            To validate demand before building hardware, I conducted eight in-depth customer discovery interviews with women across Gen Z, Millennial, and Gen X demographics (both current wearable users and non-users), supplemented by market research from IBISWorld (OD6198), McKinsey, and the World Economic Forum.
+          </p>
+
+          <figure class="media-card" style="margin-top: 16px;">
+            <div class="media-frame is-contain has-image" style="aspect-ratio: 16 / 9.2; background: #ffffff;">
+              <img
+                src="../assets/calla/calla-validation-chart.png"
+                alt="Horizontal bar chart summarizing Calla customer validation interview results across 8 participants"
+              >
+            </div>
+            <figcaption>Interview highlights (anonymized, n = 8): 100% concept interest, 88% yes/conditional at $300 (63% yes, 25% conditional), and 75% interested in additional interchangeable bracelets.</figcaption>
+          </figure>
+
+          <ul class="impact-list" style="margin-top: 20px;">
+            <li>
+              <strong>Core Friction Points:</strong> 4 of 6 current wearable users reported taking devices off for sleep; 63% raised metal tarnishing and sweat durability concerns; 50% cited a lack of hormone-cycle insight.
+            </li>
+            <li>
+              <strong>Market Sizing:</strong> $2.5B TAM (US wearable device manufacturing), $700M SAM (female users in $85K+ households), and $15M Year 5 SOM (2% of SAM).
+            </li>
+            <li>
+              <strong>Why Gen Z Young Professionals First:</strong> WEF data shows 66% of Gen Z use digital tools to monitor health (vs. 40% of older cohorts), while McKinsey reports Gen Z and millennials drive over 41% of annual US wellness spend.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Business Model & Go-to-Market Section -->
+      <section class="section story-section">
+        <h2>Business Model &amp; Roadmap</h2>
+        <div>
+          <ul class="impact-list">
+            <li>
+              <strong>Pricing &amp; Unit Economics:</strong> One-time $300 core data band ($100 unit cost, 66.7% gross margin), paired with repeat interchangeable bracelets at $50 basic (40% margin) and $100 premium (60% margin), yielding a 64.5% Year 1 blended gross margin.
+            </li>
+            <li>
+              <strong>Subscription Evaluation:</strong> Deliberately weighing app-upkeep funding against clear interview pushback on mandatory monthly wearable subscriptions.
+            </li>
+            <li>
+              <strong>3-Phase Go-to-Market:</strong> Community 1-on-1 conversations &amp; word of mouth &rarr; creator/social storytelling showing all-day transitions &rarr; limited-edition jewelry brand collaborations (inspired by Herm&egrave;s &times; Apple Watch).
+            </li>
+            <li>
+              <strong>Financial Model &amp; Ask:</strong> Modeled Year 1 revenue of $332.3K (1,081 bands) growing to $804.3K in Year 2 (2,639 bands), turning profitable in Y1 Q2 (~193 bands/quarter breakeven) under a two-phase $400K funding plan ($150K Y1 launch, $250K Y2 team build-out).
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="section" style="padding-top: 0;">
+        <div class="project-story-footer">
+          <a class="button secondary" href="airis.html">&larr; Previous Project: Airis</a>
+          <a class="button primary" href="illuminart.html">Next Project: Illuminart &rarr;</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Allison Casey. Built to grow with the work.</p>
+    </footer>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
